@@ -4,6 +4,12 @@
 
 # KBber · AI 应用工程
 
+**开发者名片 · Developer profile**
+
+Windows 在仓库根目录运行 [`tools/start.cmd`](tools/start.cmd)，用默认编辑器打开说明。
+
+从 [`assets/header.svg`](assets/header.svg) 开始。预览 README 与项目链接，确保公开材料中没有私有仓库地址或内部数据。 [协作与版本规范](AGENTS.md)
+
 我做面向金融文档和业务审核的 LLM 应用，主要解决三件事：**答案能回到原文、审核有明确规则、多轮对话能跟住上下文。**
 
 ## 精选项目
